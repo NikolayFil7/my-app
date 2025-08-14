@@ -5,7 +5,7 @@ import "./App.css";
 // императивный
 export const App = () => {
 	const year = new Date().getFullYear();
-	// декларативный
+	// декларативный стиль
 	return (
 		<div className="App">
 			<header className="App-header">
